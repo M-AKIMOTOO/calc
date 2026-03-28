@@ -1,0 +1,1 @@
+/home/akimoto/program/rust/calc/target/debug/calc: /home/akimoto/program/rust/calc/README.md /home/akimoto/program/rust/calc/src/cli.rs /home/akimoto/program/rust/calc/src/detail.rs /home/akimoto/program/rust/calc/src/eval.rs /home/akimoto/program/rust/calc/src/main.rs /home/akimoto/program/rust/calc/src/output.rs

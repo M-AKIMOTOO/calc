@@ -1,0 +1,20 @@
+[package]
+name = "calc"
+version = "0.1.1"
+edition = "2024"
+description = "A fast Rust CLI for evaluating expressions on text columns and streams."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/M-AKIMOTOO/calc.git"
+
+[dependencies]
+meval = "0.2"
+mdlite = { git = "https://github.com/M-AKIMOTOO/mdlite.git" }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+incremental = false
